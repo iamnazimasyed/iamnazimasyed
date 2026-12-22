@@ -58,6 +58,24 @@
 ---
 ### 📂 All My Repositories
 <!-- REPO-LIST:START -->
+- **[nyc-taxi-data-pipeline](https://github.com/iamnazimasyed/nyc-taxi-data-pipeline)** (`Python`) — No description provided.
+- **[LeetCode](https://github.com/iamnazimasyed/LeetCode)** (`Python`) — No description provided.
+- **[Pashurakshak](https://github.com/iamnazimasyed/Pashurakshak)** (`—`) — No description provided.
+- **[Agentic-ai-team-71](https://github.com/iamnazimasyed/Agentic-ai-team-71)** (`JavaScript`) — No description provided.
+- **[SafeChat-Ai](https://github.com/iamnazimasyed/SafeChat-Ai)** (`TypeScript`) — No description provided.
+- **[LLM_Router](https://github.com/iamnazimasyed/LLM_Router)** (`Python`) — No description provided.
+- **[AGENTIC_AI_PROJECTS](https://github.com/iamnazimasyed/AGENTIC_AI_PROJECTS)** (`Python`) — No description provided.
+- **[Custom_chat_bot](https://github.com/iamnazimasyed/Custom_chat_bot)** (`Python`) — No description provided.
+- **[n8n_automation](https://github.com/iamnazimasyed/n8n_automation)** (`—`) — No description provided.
+- **[Langraph_automation](https://github.com/iamnazimasyed/Langraph_automation)** (`Python`) — No description provided.
+- **[Ollamaagent_automation](https://github.com/iamnazimasyed/Ollamaagent_automation)** (`Python`) — No description provided.
+- **[Crewai](https://github.com/iamnazimasyed/Crewai)** (`Python`) — No description provided.
+- **[AGENTIC_AI_COURSE_CODES_PROJECTS](https://github.com/iamnazimasyed/AGENTIC_AI_COURSE_CODES_PROJECTS)** (`Jupyter Notebook`) — No description provided.
+- **[cf-stats-1](https://github.com/iamnazimasyed/cf-stats-1)** (`—`) — A github action based realtime Codeforces activity statistics card and badge generator for github readme
+- **[BSKA-shopping-website](https://github.com/iamnazimasyed/BSKA-shopping-website)** (`TypeScript`) — No description provided.
+- **[PRODIGY_GENAI_02](https://github.com/iamnazimasyed/PRODIGY_GENAI_02)** (`—`) — No description provided.
+- **[PRODIGY_GENAI_01](https://github.com/iamnazimasyed/PRODIGY_GENAI_01)** (`Python`) — No description provided.
+- **[IDEATHON-2025](https://github.com/iamnazimasyed/IDEATHON-2025)** (`—`) — Not even in my wildest dreams did I imagine that we would win 🌟  But here we are—our team secured 3rd Prize 🏆 at the Sustainability Ideathon 2025, hosted by Vignan University, among 150+ teams!  we built an AI-driven agricultural data tool to help farmers access simplified insights for better and more sustainable farming practices.
 <!-- REPO-LIST:END -->
 
 ---
