@@ -58,11 +58,11 @@
 
 **Core CS Fundamentals**
 <p>
-  <img src="https://img.shields.io/badge/DSA-0d1117?style=flat-square" />
-  <img src="https://img.shields.io/badge/OS-0d1117?style=flat-square" />
-  <img src="https://img.shields.io/badge/CN-0d1117?style=flat-square" />
-  <img src="https://img.shields.io/badge/DBMS-0d1117?style=flat-square" />
-  <img src="https://img.shields.io/badge/OOP-0d1117?style=flat-square" />
+  <img src="https://img.shields.io/badge/DSA-4F46E5?style=flat-square" />
+  <img src="https://img.shields.io/badge/OS-059669?style=flat-square" />
+  <img src="https://img.shields.io/badge/CN-0284C7?style=flat-square" />
+  <img src="https://img.shields.io/badge/DBMS-D97706?style=flat-square" />
+  <img src="https://img.shields.io/badge/OOP-DB2777?style=flat-square" />
 </p>
 
 ---
@@ -75,7 +75,7 @@
 
 ### 📊 GitHub Stats
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=iamnazimasyed&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=iamnazimasyed&show_icons=true&hide_border=true&hide_rank=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" height="165" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamnazimasyed&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" height="165" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=iamnazimasyed&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" height="165" />
 </div>
