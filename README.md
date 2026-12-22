@@ -11,7 +11,7 @@
 ### 🚀 About Me
 - 🔭 Focused on Data Engineering, AI/ML, Generative AI, and Python-based backend systems.
 - 🏆 Hackathon builder & competitive programmer (LeetCode, Codeforces, HackerRank).
-- 📫 Reach me on [LinkedIn](https://linkedin.com/in/nazimasyedcse) | [LeetCode](https://leetcode.com/u/nazimaaa/) | [Codeforces](https://codeforces.com/profile/iamnazimasyed)
+- 📫 Reach me on [LinkedIn](https://linkedin.com/in/nazimasyedcse) 
 
 ---
 
