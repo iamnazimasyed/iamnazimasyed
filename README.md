@@ -92,8 +92,41 @@
 ---
 
 ### 📊 GitHub Stats
+
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=iamnazimasyed&show_icons=true&hide_border=true&hide_rank=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamnazimasyed&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" height="165" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=iamnazimasyed&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" height="165" />
+  <!-- Side-by-side Stats & Top Languages -->
+  <img src="https://github-readme-stats.vercel.app/api?username=iamnazimasyed&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&ring_color=58a6ff" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamnazimasyed&layout=compact&hide_border=true&langs_count=8&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" height="165" />
+</div>
+
+<div align="center">
+  <!-- Streak Stats -->
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=iamnazimasyed&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff" height="165" />
+</div>
+
+<div align="center">
+  <!-- Dynamic Daily Commit Activity Graph -->
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=iamnazimasyed&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=ffffff&area=true&hide_border=true" width="100%" />
+</div>
+
+<br/>
+
+<!-- Interactive Expandable Section -->
+<details>
+  <summary><b>🏆 Click to view GitHub Trophies & Milestones</b></summary>
+  <br/>
+  <div align="center">
+    <img src="https://github-profile-trophy.vercel.app/?username=iamnazimasyed&theme=onedark&no-frame=true&no-bg=true&margin-w=6&column=7" />
+  </div>
+</details>
+
+<br/>
+
+<!-- Animated Contribution Snake -->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iamnazimasyed/iamnazimasyed/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iamnazimasyed/iamnazimasyed/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/iamnazimasyed/iamnazimasyed/output/github-contribution-grid-snake.svg" />
+  </picture>
 </div>
