@@ -35,9 +35,17 @@ jobs:
           for r in repos:
               if r["name"].lower() == username.lower():
                   continue  # skip the profile README repo itself
-              desc = r["description"] or "No description provided."
-              lang = r["language"] or "—"
-              lines.append(f"- **[{r['name']}]({r['html_url']})** (`{lang}`) — {desc}")
+
+              lang = f" `{r['language']}`" if r.get("language") else ""
+              desc = (r.get("description") or "").strip()
+
+              if desc:
+                  # Shorten very long descriptions cleanly
+                  if len(desc) > 120:
+                      desc = desc[:117].rsplit(" ", 1)[0] + "..."
+                  lines.append(f"- **[{r['name']}]({r['html_url']})**{lang} — {desc}")
+              else:
+                  lines.append(f"- **[{r['name']}]({r['html_url']})**{lang}")
 
           repo_md = "\n".join(lines) if lines else "- No public repositories yet."
 
