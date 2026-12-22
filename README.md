@@ -103,23 +103,7 @@
 </div>
 
 <div align="center">
-  <!-- Dynamic Daily Commit Activity Graph -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=iamnazimasyed&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=ffffff&area=true&hide_border=true" width="100%" />
-</div>
-
-<br/>
-
-<!-- Interactive Expandable Section -->
-<details>
-  <summary><b>🏆 Click to view GitHub Trophies & Milestones</b></summary>
-  <br/>
-  <div align="center">
-    <img src="https://github-profile-trophy.vercel.app/?username=iamnazimasyed&theme=onedark&no-frame=true&no-bg=true&margin-w=6&column=7" />
-  </div>
-</details>
-
-<br/>
-
+ 
 <!-- Animated Contribution Snake -->
 <div align="center">
   <picture>
